@@ -1,70 +1,187 @@
-# Getting Started with Create React App
+# Calculadora React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Uma calculadora moderna e responsiva desenvolvida com **React** e estilizada com **Styled Components**. O projeto foi criado como parte do curso de React.
 
-## Available Scripts
+## 📋 Descrição
 
-In the project directory, you can run:
+Este projeto implementa uma calculadora funcional com interface intuitiva que permite realizar operações matemáticas básicas e avançadas. A aplicação foi desenvolvida utilizando componentes reutilizáveis do React e mantém um código bem organizado e estruturado.
 
-### `npm start`
+## ✨ Funcionalidades
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- ➕ **Adição** - Somar dois ou mais números
+- ➖ **Subtração** - Subtrair números
+- ✖️ **Multiplicação** - Multiplicar números
+- ➗ **Divisão** - Dividir números
+- 📊 **Percentual** - Calcular percentuais em relação ao primeiro número
+- 🔄 **Limpar (C)** - Zerar completamente a calculadora
+- 🗑️ **Limpar Último (CE)** - Zerar apenas o número atual
+- ⌫ **Backspace** - Remover o último dígito digitado
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tecnologias Utilizadas
 
-### `npm test`
+- **React** (v19.2.3) - Biblioteca JavaScript para construção de interfaces
+- **Styled Components** (v6.3.5) - Solução CSS-in-JS para estilização de componentes
+- **React Scripts** (v5.0.1) - Ferramentas de build e desenvolvimento
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📦 Estrutura do Projeto
 
-### `npm run build`
+```
+calculadora/
+├── public/
+│   ├── index.html
+│   ├── manifest.json
+│   └── robots.txt
+├── src/
+│   ├── components/
+│   │   ├── Button/
+│   │   │   ├── index.js
+│   │   │   └── styles.js
+│   │   └── Input/
+│   │       ├── index.js
+│   │       └── styles.js
+│   ├── App.js
+│   ├── global.js
+│   ├── index.js
+│   └── styles.js
+├── package.json
+└── README.md
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Componentes
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+#### **Input**
+Componente responsável pela exibição do número ou resultado atual.
+- Props: `value` - valor a ser exibido
+- Campo desabilitado para visualização apenas
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+#### **Button**
+Componente reutilizável para todos os botões da calculadora.
+- Props: 
+  - `label` - texto exibido no botão
+  - `onClick` - função executada ao clicar
 
-### `npm run eject`
+#### **App**
+Componente principal que gerencia:
+- Estado dos números (currentNumber, firstNumber)
+- Operação selecionada
+- Lógica de todas as operações matemáticas
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🚀 Como Executar
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Pré-requisitos
+- Node.js (versão 14 ou superior)
+- npm ou yarn
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Instalação
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+# Clone ou acesse a pasta do projeto
+cd calculadora
 
-## Learn More
+# Instale as dependências
+npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Iniciar a Aplicação
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+# Modo desenvolvimento
+npm start
+```
 
-### Code Splitting
+A aplicação abrirá automaticamente no navegador em [http://localhost:3000](http://localhost:3000).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Compilar para Produção
 
-### Analyzing the Bundle Size
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Executar Testes
 
-### Making a Progressive Web App
+```bash
+npm test
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 💡 Como Usar
 
-### Advanced Configuration
+1. **Digite um número** clicando nos botões numéricos (0-9)
+2. **Selecione uma operação** (+, -, x, /)
+3. **Digite o segundo número**
+4. **Clique em (=)** para ver o resultado
+5. **Use CE** para limpar o número atual
+6. **Use C** para limpar tudo e recomeçar
+7. **Use ⌫** para remover o último dígito
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Exemplos de Operações
 
-### Deployment
+- `5 + 3 = 8`
+- `10 - 4 = 6`
+- `7 x 8 = 56`
+- `20 / 4 = 5`
+- `100 - 50% = 50` (50% de 100 subtraído de 100)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🎨 Estilização
 
-### `npm run build` fails to minify
+O projeto utiliza **Styled Components** para toda a estilização, permitindo:
+- Componentes estilizados isolados
+- Reutilização de estilos
+- Temas e variáveis CSS dinâmicas
+- Melhor performance com CSS gerado apenas para componentes utilizados
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📝 Dependências do Projeto
+
+```json
+{
+  "@testing-library/react": "^16.3.1",
+  "@testing-library/jest-dom": "^6.9.1",
+  "react": "^19.2.3",
+  "react-dom": "^19.2.3",
+  "styled-components": "^6.3.5"
+}
+```
+
+## 🧪 Testes
+
+O projeto está configurado com **Testing Library** para testes de componentes React. Para criar ou executar testes:
+
+```bash
+npm test
+```
+
+## 📄 Scripts Disponíveis
+
+| Script | Descrição |
+|--------|-----------|
+| `npm start` | Inicia o servidor de desenvolvimento |
+| `npm run build` | Cria uma compilação otimizada para produção |
+| `npm test` | Executa os testes do projeto |
+| `npm eject` | Expõe a configuração (operação irreversível) |
+
+## 🔧 Suporte para Navegadores
+
+- Chrome (última versão)
+- Firefox (última versão)
+- Safari (última versão)
+- Navegadores com >0.2% de uso global
+
+## 📚 Aprendizados
+
+Este projeto é um ótimo exemplo para aprender:
+- Componentes funcionais React
+- Gerenciamento de estado com `useState`
+- Props em React
+- Styled Components para estilização
+- Lógica de operações matemáticas em JavaScript
+
+## 💻 Autor
+
+Desenvolvido como projeto educacional do **Curso de React**.
+
+## 📄 Licença
+
+Este projeto é fornecido como material educacional.
+
+---
+
+**Aproveite a calculadora!** ✨
